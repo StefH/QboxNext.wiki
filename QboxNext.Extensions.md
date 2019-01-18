@@ -1,4 +1,3 @@
-# QboxNext.Extensions
 This is an extension project which uses the code from QboxNext.
 
 See points below for the new functionality:
