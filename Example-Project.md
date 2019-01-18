@@ -1,0 +1,14 @@
+## QBoxNext.WebApi
+WebApi which receives messages and state sent by the Qbox.
+
+## QBoxNext.Business
+This project is a DI compatible business project which stores the received measurements data from Qbox.
+
+## QboxNext.Domain
+Domain model.
+
+## QboxNext.Common
+Common logic.
+
+### QboxNext.Infrastructure.Azure
+This project stores the measurements and state in Azure Tables.
