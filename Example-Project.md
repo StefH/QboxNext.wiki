@@ -12,3 +12,6 @@ Common logic.
 
 ### QboxNext.Infrastructure.Azure
 This project stores the measurements and state in Azure Tables.
+
+
+For more details see the example [QboxNext.WebApi](https://github.com/StefH/QboxNext/tree/master/src-webapi/QboxNext.WebApi) project.
