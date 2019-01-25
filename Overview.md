@@ -1,5 +1,5 @@
 # Overview
-![](https://i.ibb.co/PxH498Q/overview.png)
+![](https://i.ibb.co/p67HZwW/overview.png)
 
 ## Flow
 1. Qbox collects measurements from electricity meter and gas meter
