@@ -1,5 +1,5 @@
 # Overview
-![](https://github.com/StefH/QboxNext/blob/master/resources/overview.png)
+![](https://i.ibb.co/PxH498Q/overview.png)
 
 ## Flow
 0. Qbox collects measurements from electricity meter and gas meter
