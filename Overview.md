@@ -5,5 +5,5 @@
 1. Qbox collects measurements from electricity meter and gas meter
 2. Qbox send message to http://qserver.qurrent.nl, however this endpoint does not exists anymore
 3. The PI Hole running on a PI Zero W returns the ip-address from the Web Api running in Azure Container
-4. Qbox scan now send the message to Web Api
+4. Qbox can now send the message to Web Api
 5. The Web Api stores the state and measurements in Azure Table storage
