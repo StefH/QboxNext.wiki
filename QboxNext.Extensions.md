@@ -28,4 +28,4 @@ public async Task<ActionResult> PostAsync([NotNull] string productNumber, [NotNu
   return Ok(result);
 }
 ```
-For more details see the example [QboxNext.WebApi](https://github.com/StefH/QboxNext/tree/master/src-webapi/QboxNext.WebApi) project.
+For more details see the example [QboxNext.DataReceiver](https://github.com/StefH/QboxNext/tree/master/src-sercer/QboxNext.Server.DataReceiver) project.
