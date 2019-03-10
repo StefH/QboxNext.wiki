@@ -14,4 +14,4 @@ Common logic.
 This project stores the measurements and state in Azure Tables.
 
 
-For more details see the example [QboxNext.WebApi](https://github.com/StefH/QboxNext/tree/master/src-server/QboxNext.Server.DataReceiver) project.
+For more details see the example [QboxNext.Server.DataReceiver](https://github.com/StefH/QboxNext/tree/master/src-server/QboxNext.Server.DataReceiver) project.
