@@ -15,5 +15,5 @@
 ### PI Hole
 Use this command to link http://qserver.qurrent.nl to the ip-address from the Azure Container Instance 
 ``` sh
-pihole -a hostrecord qserver.qurrent.nl 52.157.235.162
+pihole -a hostrecord qserver.qurrent.nl x.x.x.x
 ```
