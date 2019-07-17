@@ -25,7 +25,7 @@ public async Task<ActionResult> PostAsync([NotNull] string productNumber, [NotNu
   var handler = _qboxNextDataHandlerFactory.Create(qboxDataDumpContext);
   string result = await handler.HandleAsync();
 
-  return Ok(result);
+  return Content(result);
 }
 ```
 For more details see the example [QboxNext.DataReceiver](https://github.com/StefH/QboxNext/tree/master/src-server/QboxNext.Server.DataReceiver) project.
