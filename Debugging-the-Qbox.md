@@ -1,6 +1,6 @@
 It's also possible to connect your Qbox to a Windows based system in order to test the connection and the WebApi.
 
-This manual is based on the Linux version[Qserver_op_Raspberry_Pi3_installeren](https://qboxnext.miraheze.org/wiki/Qserver_op_Raspberry_Pi3_installeren).
+This manual is based on the Linux version [Qserver_op_Raspberry_Pi3_installeren](https://qboxnext.miraheze.org/wiki/Qserver_op_Raspberry_Pi3_installeren).
 
 ### 0. Configure a static ip-address for your ethernet connection
 ![]( https://raw.githubusercontent.com/StefH/QboxNext/master/Tools/dhcpsrv2.5.2/ethernet_ipv4_settings.png)
